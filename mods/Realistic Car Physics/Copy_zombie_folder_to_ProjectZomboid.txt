@@ -1,0 +1,1 @@
+Copy the zombie folder in this directory to your zomboid install directory. It can be found by right clicking zomboid in your steam library, going to properties -> Installed files and clicking Browse

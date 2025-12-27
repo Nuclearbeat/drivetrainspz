@@ -1,0 +1,57 @@
+Sandbox_PTBR = {
+    Sandbox_RealisticCarPhysics = "Física Realista de Carros",
+
+    Sandbox_RCP_TorqueModifierStandard = "Multiplicador de Torque Padrão",
+    Sandbox_RCP_TorqueModifierStandard_tooltip = "Multiplicador base de torque para todos os carros Padrão",
+
+    Sandbox_RCP_TorqueModifierHeavyDuty = "Multiplicador de Torque Pesado",
+    Sandbox_RCP_TorqueModifierHeavyDuty_tooltip = "Multiplicador base de torque para todos os carros Pesados",
+
+    Sandbox_RCP_TorqueModifierSport = "Multiplicador de Torque Esportivo",
+    Sandbox_RCP_TorqueModifierSport_tooltip = "Multiplicador base de torque para todos os carros Esportivos",
+
+    Sandbox_RCP_TorqueMultiplierLimit = "Multiplicador de Torque em baixa RPM",
+    Sandbox_RCP_TorqueMultiplierLimit_tooltip = "Quanto o conversor de torque pode aumentar o torque em baixíssima velocidade das rodas. 2.5 é o limite realista para conversores de torque dos anos 90. Menos que isso reduz a capacidade de empurrar zumbis e outros carros em baixa velocidade.",
+
+    Sandbox_RCP_AccelerationTraction = "Multiplicador geral de tração na aceleração",
+    Sandbox_RCP_AccelerationTraction_tooltip = "Multiplicador da tração dos pneus ao acelerar. Reduza para mais derrapagens, aumente para mais tração",
+
+    Sandbox_RCP_AccelerationTractionOffroad = "Multiplicador de tração fora de estrada",
+    Sandbox_RCP_AccelerationTractionOffroad_tooltip = "Multiplica a tração do veículo por este valor quando fora de estrada",
+    
+    Sandbox_RCP_AccelerationTractionRaining = "Multiplicador de tração na chuva",
+    Sandbox_RCP_AccelerationTractionRaining_tooltip = "Multiplica a tração do veículo por este valor quando estiver chovendo",
+    
+    Sandbox_RCP_AccelerationTractionSnow = "Multiplicador de tração na neve",
+    Sandbox_RCP_AccelerationTractionSnow_tooltip = "Multiplica a tração do veículo por este valor quando o solo estiver coberto de neve",
+
+    Sandbox_RCP_AutoStart = "Ligar veículo com pedal do acelerador",
+    Sandbox_RCP_AutoStart_tooltip = "Recomenda-se testar com esta opção desativada para mais realismo! Você pode ligar o carro com a tecla de ignição (N por padrão) ou clicando no ícone do motor",
+	
+    Sandbox_RCP_TorqueModifierIndivual = "Ajuste Individual de Torque do Carro",
+    Sandbox_RCP_TorqueModifierIndivual_tooltip = "Ajuste o torque de qualquer veículo! Inclua parte do nome e o valor desejado! Exemplo: Step Van:0.95/Valuline:0.95",
+
+    Sandbox_RCP_SpeedOverride = "Sobrescrever Velocidade Máxima Individual",
+    Sandbox_RCP_SpeedOverride_tooltip = "Ajuste a velocidade máxima de qualquer veículo! Inclua parte do nome e o novo valor desejado! Exemplo: Step Van:80/Valuline:70",
+    
+    Sandbox_RCP_EasyTow = "Reboque fácil sem chave",
+    Sandbox_RCP_EasyTow_tooltip = "Se desmarcado, você precisa da chave na ignição ou fazer ligação direta para rebocar facilmente (desativa o freio de estacionamento). Se marcado, sempre será fácil rebocar!",
+
+    Sandbox_RCP_SteeringFactorLowSpeed = "Sensibilidade da Direção em baixa velocidade",
+    Sandbox_RCP_SteeringFactorLowSpeed_tooltip = "Sensibilidade da direção em baixa velocidade",
+
+	Sandbox_RCP_SteeringFactorHighSpeed = "Sensibilidade da Direção em alta velocidade",
+    Sandbox_RCP_SteeringFactorHighSpeed_tooltip = "Sensibilidade da direção em alta velocidade",
+	
+	Sandbox_RCP_SteeringCenteringLowSpeed = "Centralização da Direção em baixa velocidade",
+    Sandbox_RCP_SteeringCenteringLowSpeed_tooltip = "Velocidade de centralização da direção (ex.: quão rápido o volante retorna ao centro) em baixa velocidade",
+	
+	Sandbox_RCP_SteeringCenteringHighSpeed = "Centralização da Direção em alta velocidade",
+    Sandbox_RCP_SteeringCenteringHighSpeed_tooltip = "Velocidade de centralização da direção (ex.: quão rápido o volante retorna ao centro) em alta velocidade",
+
+	Sandbox_RCP_SteeringSnapback = "Multiplicador de Retorno da Direção",
+    Sandbox_RCP_SteeringSnapback_tooltip = "Multiplicador da velocidade de retorno da direção quando você gira de volta ao centro",
+
+	Sandbox_RCP_SteeringHighSpeed = "Velocidade considerada alta",
+    Sandbox_RCP_SteeringHighSpeed_tooltip = "Qual velocidade é considerada alta para efeitos da direção. Aumentar acima desse valor não altera mais a resposta da direção.",
+}

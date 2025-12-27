@@ -1,0 +1,29 @@
+IGUI_PTBR = {
+	IGUI_RCP_ModOptionsName = "Configurações de Física Realista de Carros",
+	IGUI_RCP_ModOptionHeaderTransmission = "Transmissão",
+	IGUI_RCP_ModOptionHeaderKeybinds = "Atalhos de Teclado",
+
+	IGUI_RCP_NotProperlyInstalled = "Realistic Car Physics não está instalado corretamente. Veja a página da oficina para detalhes",
+	IGUI_RCP_Outdated = "A instalação do Realistic Car Physics está desatualizada. Reinstale a pasta Zombie. Veja a página da oficina para detalhes",
+
+    IGUI_RCP_SkidVolume = "Volume de Derrapagem",
+    IGUI_RCP_SkidVolume_Tooltip = "Volume dos sons de derrapagem",
+	
+	IGUI_RCP_TowedSkidding = "Derrapagem ao Rebocar",
+	IGUI_RCP_TowedSkidding_Tooltip = "Ative se quiser que o veículo rebocado faça barulho de derrapagem quando balançar",
+	
+	IGUI_RCP_ManualShift = "Troca Manual",
+	IGUI_RCP_ManualShift_Tooltip = "Ative para troca manual de marchas!",
+	
+	IGUI_RCP_AutomaticReverse = "Ré Automática",
+	IGUI_RCP_AutomaticReverse_Tooltip = "Ative para engatar ré automaticamente ao parar e segurar o freio. Caso contrário, você precisará trocar manualmente para ré. Só importa quando a troca manual está ativada.",
+	
+	IGUI_RCP_AnalogThrottle = "Acelerador Analógico",
+	IGUI_RCP_AnalogThrottle_Tooltip = "Suporte a acelerador analógico para controles/gamepads",
+
+	IGUI_RCP_ShiftUp = "Subir Marcha",
+	IGUI_RCP_ShiftUp_Tooltip = "Sobe uma marcha no modo de transmissão manual",
+	
+	IGUI_RCP_ShiftDown = "Reduzir Marcha",
+	IGUI_RCP_ShiftDown_Tooltip = "Reduz uma marcha no modo de transmissão manual",
+}

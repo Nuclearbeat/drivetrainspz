@@ -1,0 +1,153 @@
+VERSION = 1,
+
+
+option RealisticCarPhysics.AutoStart
+{
+    type = boolean, default = true,
+    page = RealisticCarPhysics, translation = RCP_AutoStart,
+}
+
+option RealisticCarPhysics.EasyTow
+{
+    type = boolean, default = true,
+    page = RealisticCarPhysics, translation = RCP_EasyTow,
+}
+
+option RealisticCarPhysics.TorqueModifierSport
+{
+    type = double, min = 0, max = 5, default = 1,
+    page = RealisticCarPhysics, translation = RCP_TorqueModifierSport,
+}
+
+option RealisticCarPhysics.TorqueModifierStandard
+{
+    type = double, min = 0, max = 5, default = 1,
+    page = RealisticCarPhysics, translation = RCP_TorqueModifierStandard,
+}
+
+option RealisticCarPhysics.TorqueModifierHeavyDuty
+{
+    type = double, min = 0, max = 5, default = 1,
+    page = RealisticCarPhysics, translation = RCP_TorqueModifierHeavyDuty,
+}
+
+option RealisticCarPhysics.TorqueMultiplierLimit
+{
+    type = double, min = 1, max = 4, default = 2.5,
+    page = RealisticCarPhysics, translation = RCP_TorqueMultiplierLimit,
+}
+
+option RealisticCarPhysics.TorqueModifierIndivual
+{
+    type = string,
+	default = Step Van:0.95/Valuline:0.95,
+    page = RealisticCarPhysics, translation = RCP_TorqueModifierIndivual,
+}
+
+option RealisticCarPhysics.SpeedOverride
+{
+    type = string,
+    default = Step Van:80/Valuline:70,
+    page = RealisticCarPhysics, translation = RCP_SpeedOverride,
+}
+
+option RealisticCarPhysics.ReverseSpeedMax
+{
+    type = double, min = 5, max = 120, default = 40,
+    page = RealisticCarPhysics, translation = RCP_ReverseSpeedMax,
+}
+
+option RealisticCarPhysics.AerodynamicDragSport
+{
+    type = double, min = 0, max = 10, default = 0.70,
+    page = RealisticCarPhysics, translation = RCP_AerodynamicDragSport,
+}
+
+option RealisticCarPhysics.AerodynamicDragStandard
+{
+    type = double, min = 0, max = 10, default = 1,
+    page = RealisticCarPhysics, translation = RCP_AerodynamicDragStandard,
+}
+option RealisticCarPhysics.AerodynamicDragHeavyDuty
+{
+    type = double, min = 0, max = 10, default = 1.5,
+    page = RealisticCarPhysics, translation = RCP_AerodynamicDragHeavyDuty,
+}
+
+
+option RealisticCarPhysics.RollingResistance
+{
+    type = double, min = 0, max = 10, default = 0.05,
+    page = RealisticCarPhysics, translation = RCP_RollingResistance,
+}
+option RealisticCarPhysics.RollingResistanceSpeed
+{
+    type = double, min = 0, max = 10, default = 0.1,
+    page = RealisticCarPhysics, translation = RCP_RollingResistanceSpeed,
+}
+
+option RealisticCarPhysics.OffroadRollingResistance
+{
+    type = double, min = 0, max = 10, default = 0.2,
+    page = RealisticCarPhysics, translation = RCP_OffroadRollingResistance,
+}
+option RealisticCarPhysics.OffroadRollingResistanceSpeed
+{
+    type = double, min = 0, max = 10, default = 1.0,
+    page = RealisticCarPhysics, translation = RCP_OffroadRollingResistanceSpeed,
+}
+
+
+option RealisticCarPhysics.TractionModification
+{
+    type = boolean, default = true,
+    page = RealisticCarPhysics, translation = RCP_TractionModification,
+}
+
+option RealisticCarPhysics.OverallTraction
+{
+    type = double, min = 0, max = 10, default = 1,
+    page = RealisticCarPhysics, translation = RCP_OverallTraction,
+}
+
+option RealisticCarPhysics.AccelerationTraction
+{
+    type = double, min = 0, max = 10, default = 1,
+    page = RealisticCarPhysics, translation = RCP_AccelerationTraction,
+}
+
+option RealisticCarPhysics.TractionOffroad
+{
+    type = double, min = 0, max = 1, default = 0.6,
+    page = RealisticCarPhysics, translation = RCP_TractionOffroad,
+}
+option RealisticCarPhysics.TractionRaining
+{
+    type = double, min = 0, max = 1, default = 0.7,
+    page = RealisticCarPhysics, translation = RCP_TractionRaining,
+}
+
+option RealisticCarPhysics.TractionSnow
+{
+    type = double, min = 0, max = 1, default = 0.4,
+    page = RealisticCarPhysics, translation = RCP_TractionSnow,
+}
+
+option RealisticCarPhysics.PlantImpulse
+{
+    type = double, min = 0, max = 10, default = 1,
+    page = RealisticCarPhysics, translation = RCP_PlantImpulse,
+}
+
+option RealisticCarPhysics.ZombieImpulse
+{
+    type = double, min = 0, max = 10, default = 1,
+    page = RealisticCarPhysics, translation = RCP_ZombieImpulse,
+}
+
+option RealisticCarPhysics.CorpseImpulse
+{
+    type = double, min = 0, max = 10, default = 1,
+    page = RealisticCarPhysics, translation = RCP_CorpseImpulse,
+}
+
